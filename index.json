@@ -1,0 +1,43 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "RW",
+  "name": "Rwanda"
+ },
+ "at": "2026-12-07T19:40:08Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 9963,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 9963,
+   "bytes": 709218,
+   "south": -2.908,
+   "north": -1.0419
+  }
+ ],
+ "bytes": 709218,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 850,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 850,
+    "bytes": 54775,
+    "south": -2.8341,
+    "north": -1.0396
+   }
+  ],
+  "bytes": 54775,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-rw",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 2200
+}
