@@ -79,7 +79,53 @@ The cities and towns this repository names — **10 cities**, **98 towns** and 7
 | Miyove | town | -1.6127 | 29.9777 |
 | Muganza | town | -2.6434 | 29.0118 |
 | Mugina | town | -1.6801 | 30.1010 |
-
-The other 48 towns are in the same files, in name order within their part.
+| Muhazi | town | -1.8906 | 30.4495 |
+| Muhororo | town | -2.5124 | 29.7696 |
+| Mukamira | town | -1.6150 | 29.5011 |
+| Murindi | town | -1.9717 | 30.1764 |
+| Musambira | town | -2.0448 | 29.8419 |
+| Musasa | town | -1.8282 | 29.8495 |
+| Nemba | town | -1.6423 | 29.7870 |
+| Ngarama | town | -1.5399 | 30.2413 |
+| Ngoma | town | -2.1664 | 30.5391 |
+| Ngororero | town | -1.8547 | 29.6325 |
+| Nstinda | town | -1.9432 | 30.4525 |
+| Ntunga | town | -1.9616 | 30.3514 |
+| Nyabishungu | town | -2.6106 | 29.0198 |
+| Nyacyonga | town | -1.8682 | 30.0847 |
+| Nyagasambu | town | -1.8927 | 30.2789 |
+| Nyagatare | town | -1.2986 | 30.3295 |
+| Nyakabuye | town | -2.5657 | 29.0308 |
+| Nyakarambi | town | -2.2740 | 30.6757 |
+| Nyakayaga | town | -1.6822 | 30.4056 |
+| Nyamagabe | town | -2.4721 | 29.5828 |
+| Nyamirama | town | -1.9318 | 30.5035 |
+| Nzige | town | -2.0253 | 30.3364 |
+| Ramiro | town | -2.2508 | 30.2166 |
+| Remera | town | -2.0853 | 30.5576 |
+| Rilima | town | -2.1553 | 30.2288 |
+| Rubona | town | -2.4829 | 29.7715 |
+| Ruganda | town | -1.7990 | 29.8962 |
+| Rugaragara | town | -2.6572 | 29.0116 |
+| Rugendabari | town | -1.9480 | 29.6785 |
+| Ruhango | town | -2.2428 | 29.7870 |
+| Ruhango | town | -2.2309 | 29.7875 |
+| Ruhondo | town | -1.5313 | 29.7213 |
+| Rukara | town | -1.7986 | 30.5049 |
+| Rukara | town | -1.7945 | 30.5077 |
+| Rukoli | town | -2.0842 | 30.3072 |
+| Rukomo | town | -1.6292 | 30.1031 |
+| Rukumberi | town | -2.1834 | 30.3502 |
+| Runda | town | -1.9709 | 29.9552 |
+| Ruramira | town | -1.9586 | 30.5349 |
+| Rushashi | town | -1.7326 | 29.8579 |
+| Rusine | town | -1.8127 | 30.0968 |
+| Rusomo | town | -2.3819 | 30.7767 |
+| Rusumo | town | -1.6734 | 30.0924 |
+| Rwabutazi | town | -2.3072 | 30.5649 |
+| Rwafandi | town | -1.7117 | 30.1240 |
+| Sake | town | -2.2205 | 30.3850 |
+| Sake | town | -2.2189 | 30.3849 |
+| Save | town | -2.5301 | 29.7623 |
 
 Every settlement this country has — down to the hamlets and the neighbourhoods — is in `cities/`, one row per place, the same `[id, lat, lon, name, kind]` shape as `places/`.
