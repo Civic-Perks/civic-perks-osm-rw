@@ -4,8 +4,9 @@ The named places and the cities of **Rwanda** (RW), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 9,963 places in 1 part(s) of this repository
-- 850 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 9,921 places in 1 part(s) of this repository
+- 848 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 592 transport stops and 83 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **10 cities**, **98 towns** and 742 smaller settlements, 850 rows in all:
+The cities and towns this repository names — **9 cities**, **98 towns** and 741 smaller settlements, 848 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -23,7 +24,6 @@ The cities and towns this repository names — **10 cities**, **98 towns** and 7
 | Gisenyi | city | -1.6936 | 29.2599 |
 | Huye | city | -2.6053 | 29.7401 |
 | Kigali | city | -1.9534 | 30.1140 |
-| Kimihurura | city | -1.9574 | 30.0906 |
 | Muhanga | city | -2.0845 | 29.7529 |
 | Musanze | city | -1.5041 | 29.6363 |
 | Nyanza | city | -2.3525 | 29.7505 |

@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "RW",
+  "name": "Rwanda"
+ },
+ "at": "2026-12-23T08:30:39Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 592,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 592,
+   "bytes": 69997,
+   "south": -2.6016,
+   "north": -1.4485
+  }
+ ],
+ "bytes": 69997,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 83,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 83,
+    "bytes": 32335
+   }
+  ],
+  "bytes": 32335,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

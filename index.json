@@ -4,40 +4,49 @@
   "iso": "RW",
   "name": "Rwanda"
  },
- "at": "2026-12-07T19:40:08Z",
+ "at": "2026-12-23T08:30:39Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 9963,
+ "count": 9921,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 9963,
-   "bytes": 709218,
+   "count": 9921,
+   "bytes": 705412,
    "south": -2.908,
    "north": -1.0419
   }
  ],
- "bytes": 709218,
+ "bytes": 705412,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
-  "count": 850,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 848,
   "parts": [
    {
     "file": "cities/part-0001.json",
-    "count": 850,
-    "bytes": 54775,
+    "count": 848,
+    "bytes": 54652,
     "south": -2.8341,
     "north": -1.0396
    }
   ],
-  "bytes": 54775,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 54652
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T08:30:39Z",
+  "count": 592,
+  "routes": 83,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-rw",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 2200
+ "cells": 2201
 }

@@ -1,19 +1,19 @@
 {
  "schema": "civic-perks.osm-places/cell/1../index/1",
- "at": "2026-12-07T19:40:09.100Z",
+ "at": "2026-12-23T08:30:43.047Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "© OpenStreetMap contributors",
  "counts": {
   "cities": 0,
   "placesRead": 0,
-  "places": 9963,
-  "cells": 2200,
+  "places": 9921,
+  "cells": 2201,
   "withoutKind": 0,
   "droppedByCellCap": 0,
   "unchangedCells": 0,
   "countries": 1,
-  "placesFromCountries": 9963
+  "placesFromCountries": 9921
  },
  "countries": [
   "RW"
